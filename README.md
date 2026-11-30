@@ -2,31 +2,6 @@
 
 -Este cuaderno se va a utilizar para recojer la información y las actividades que se hagan en clase.
 
-*Inkscape.
-
-*Proyecto puerta.
-
-*Ciudadania digital critica.
-
-*Fake news.
-
-*Encriptacion.
-
--Formulario y cuestionario.
-
--Hoja de calculo.
-
--Harware.
-
--Programacion.
-
--Procesador de textos.
-
--Gimp.
-
-
-
-
 # LECTURA:
 ## Criptomonedas, ¿dinero sin bancos?
 Las criptomonedas, como Bitcoin, funcionan gracias a una tecnología llamada blockchain, que registra todas las operaciones en muchos ordenadores, haciendo muy difícil modificar los pagos.
@@ -109,10 +84,17 @@ Hay el retrato de una persona con un fondo bastante plano fácil de recortar, y 
 <img width="627" height="940" alt="imagen" src="https://github.com/user-attachments/assets/e8116619-8376-437d-b8a8-695480312766" />
 <img width="627" height="940" alt="imagen" src="https://github.com/user-attachments/assets/8b8917a4-913c-469a-b249-6f26f92693b1" />
 
+# Silueta
+Busca la imagen de una persona saltando con un fondo plano fácil de recortar. Genera la silueta de la persona saltando.
 
+<img width="612" height="408" alt="imagen" src="https://github.com/user-attachments/assets/588125af-927d-4e32-bbeb-cb219d21ae3d" />
+<img width="612" height="408" alt="imagen" src="https://github.com/user-attachments/assets/0ba67919-1869-4d40-9dc1-bbc06bc16c3e" />
 
-
-
+# Tuneado de zapatilla.
+La practica consiste en tunear una zapatilla, seleccionando zonas de color similar, y luego cambiando su color o modificando su textura.
+El archivo ya dispone de algunas texturas para trabajar, pero tú puedes descargarte más desde la web PIXABAY. 
+<img width="655" height="544" alt="imagen" src="https://github.com/user-attachments/assets/3a502f79-4f5b-41fc-b924-7feb01bfe0b6" />
+<img width="1280" height="853" alt="imagen" src="https://github.com/user-attachments/assets/de469a04-0c35-4ef8-bc1f-733ba545b149" />
 
 
 
