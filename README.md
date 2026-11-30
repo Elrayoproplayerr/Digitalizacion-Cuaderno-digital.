@@ -97,6 +97,27 @@ Hay que realizar dos prácticas de diseño vectorial:
 
 
 # Vectorización.
+Hay que vectorizar una imagen mapa de bits.
+Elige una imagen.png con el fondo transparente de Internet y vectorízala usando Inkscape.
+
+<img width="940" height="940" alt="imagen" src="https://github.com/user-attachments/assets/3f5adcd1-377e-45f3-91d7-785cb5f7009b" />
+
+
+# RETRATO EN BLANCO Y NEGRO.
+Hay el retrato de una persona con un fondo bastante plano fácil de recortar, y con ropa colorida. Usando la herramienta umbral, genera una imagen en blanco y negro.
+
+<img width="627" height="940" alt="imagen" src="https://github.com/user-attachments/assets/e8116619-8376-437d-b8a8-695480312766" />
+<img width="627" height="940" alt="imagen" src="https://github.com/user-attachments/assets/8b8917a4-913c-469a-b249-6f26f92693b1" />
+
+
+
+
+
+
+
+
+
+
 
 
 
